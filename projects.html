@@ -1,0 +1,96 @@
+<!-- DEVELOPER: Arianna Garcia, IT117-002, Spring 2026 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Arianna Garcia Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.png" alt="Arianna Garcia Logo" style="height: 100px;" class="rounded">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="projects.html">Projects</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="leadershipDrop" data-bs-toggle="dropdown">Leadership</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="ra.html">Resident Assistant</a></li>
+                            <li><a class="dropdown-item" href="cds.html">Career Development Services</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h1 class="mb-4 text-center">Technical Projects</h1>
+        <p class="lead text-center mb-5">
+            Below are detailed overviews of my technical work, ranging from web-based authentication systems to complex algorithmic solvers developed during my time at NJIT.
+        </p>
+
+        <div class="row mb-5 align-items-center">
+            <div class="col-md-6">
+                <img src="images/cars2go.png" class="img-fluid rounded shadow" alt="CarsToGo homepage image">
+            </div>
+            <div class="col-md-6">
+                <h2 class="text-primary mt-3">Cars To Go Representative Login Page</h2>
+                <p class="text-muted">HTML, CSS, JavaScript, PHP, SQL | Jan. - May 2025</p>
+                <p>
+                    I engineered a responsive authentication interface for a representative portal, which successfully reduced form submission errors by 30% through improved validation logic.
+                </p>
+                <ul>
+                    <li>Integrated dynamic transaction workflows using JavaScript dropdown logic.</li>
+                    <li>Designed modular CSS components to standardize UI elements across the portal.</li>
+                    <li>Built the backend using PHP and SQL for secure data handling.</li>
+                </ul>
+            </div>
+        </div>
+
+        <hr class="my-5">
+
+        <div class="row mb-5 align-items-center flex-md-row-reverse">
+            <div class="col-md-6">
+                <img src="images/maze.png" class="img-fluid rounded shadow" alt="Maze Solver Image">
+            </div>
+            <div class="col-md-6">
+                <h2 class="text-primary mt-3">Recursive Maze Solver</h2>
+                <p class="text-muted">Java, C# | Sept. - Oct. 2024</p>
+                <p>
+                    I developed an automated maze navigation program that utilizes a depth-first search algorithm to find and generate optimal solution paths.
+                </p>
+                <ul>
+                    <li>Created file parsing logic to automate the loading of complex maze configurations.</li>
+                    <li>Implemented boundary checks and error handling to ensure program robustness.</li>
+                    <li>Developed the core logic in both Java and C# to compare language performance.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer mt-auto py-3 bg-dark text-white text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Arianna Garcia | <a href="#" class="text-info text-decoration-none">Terms of Service</a> | <a href="#" class="text-info text-decoration-none">Privacy Statement</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
